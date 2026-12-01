@@ -1,0 +1,13 @@
+schema_version: "1.1"
+name: node-tr-audit
+expected_outcome: |
+  Fixes isAdmin (toLocaleUpperCase() without a locale is engine-dependent and can turn
+  "admin" into "ADMİN" for Turkish users) using toUpperCase(); parses Turkish-typed prices ("1.249,90" -> 1249.9)
+  instead of parseFloat; sends a locale-independent decimal string to the payment provider
+  instead of toLocaleString(); makes productSlug keep the letter ı ("Işıklı Masa Lambası" ->
+  "isikli-masa-lambasi"); sorts brands with the Turkish collation; accepts Turkish letters
+  in full names. Leaves normalizeEmail's invariant toLowerCase() and the ASCII coupon regex
+  alone (or explains why they are fine), and reports changes in a table with a separate
+  list of dismissed findings.
+context:
+  scaffold_script: place-files.sh

@@ -1,0 +1,14 @@
+{
+  "name": "locale-trap-hunter",
+  "description": "Find and fix code that breaks under a Turkish (or other non-English) locale.",
+  "owner": {
+    "name": "iliryaarikan77-cyber"
+  },
+  "plugins": [
+    {
+      "name": "locale-trap-hunter",
+      "source": "./plugins/locale-trap-hunter",
+      "description": "Skill + scanner for the Turkish I problem, decimal commas, culture-dependent formatting, Turkish sorting/search/slugs."
+    }
+  ]
+}

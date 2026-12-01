@@ -1,0 +1,12 @@
+{
+  "name": "locale-trap-hunter",
+  "version": "1.0.0",
+  "description": "Finds and fixes locale-dependent bugs: the Turkish dotted/dotless I problem, decimal-comma parsing, culture-dependent number/date output, Turkish sorting, search and slugs.",
+  "author": {
+    "name": "iliryaarikan77-cyber"
+  },
+  "homepage": "https://github.com/iliryaarikan77-cyber/locale-trap-hunter",
+  "repository": "https://github.com/iliryaarikan77-cyber/locale-trap-hunter",
+  "license": "MIT",
+  "keywords": ["locale", "i18n", "turkish", "turkish-i", "culture", "tr-TR", "bug-finder", "skill"]
+}

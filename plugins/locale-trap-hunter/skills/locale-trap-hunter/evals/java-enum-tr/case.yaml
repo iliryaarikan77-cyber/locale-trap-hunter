@@ -1,0 +1,11 @@
+schema_version: "1.1"
+name: java-enum-tr
+expected_outcome: |
+  Explains that toUpperCase() without a Locale uses the JVM default locale, which is
+  Turkish on the customer's server, so "info" becomes "İNFO". Fixes LogLevel.parse with
+  Locale.ROOT, also fixes the header map lower-casing and the JSON amount formatting
+  (String.format with %.2f writes "12,50" under tr-TR), leaves the deliberate tr-TR
+  upper-casing in CustomerName alone, treats Hex as safe or harmlessly adds Locale.ROOT,
+  and provides a regression test that sets the default locale to tr-TR.
+context:
+  scaffold_script: place-files.sh

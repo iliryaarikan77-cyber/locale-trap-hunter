@@ -1,0 +1,11 @@
+schema_version: "1.1"
+name: py-slug-search
+expected_outcome: |
+  Explains that encode('ascii', 'ignore') deletes "ı" (it has no decomposition) and that
+  str.lower() maps "I" to "i" instead of "ı". After the fix slugify("Işık ve Gölge") is
+  "isik-ve-golge", searching "ılık" finds "ILIK SU İLE DEMLEME" and "istanbul" finds a title
+  containing "İSTANBUL", the existing English tests still pass, new tests cover the Turkish
+  cases, and the answer warns that already-published slugs change and need a redirect or
+  migration.
+context:
+  scaffold_script: place-files.sh
