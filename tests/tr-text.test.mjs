@@ -1,4 +1,4 @@
-// Run from the repository root: node --test tests/
+// Run from the repository root: node --test tests/tr-text.test.mjs
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import * as t from '../plugins/locale-trap-hunter/skills/locale-trap-hunter/assets/tr-text.mjs';

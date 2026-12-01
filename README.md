@@ -94,7 +94,7 @@ tools/package_skill.py                  .skill paketini üretir
 
 ```bash
 python -m unittest discover -s tests          # tarayıcı testleri
-node --test tests/                            # JS yardımcı testleri
+node --test tests/tr-text.test.mjs           # JS yardımcı testleri
 python tests/claims/claims.py                 # iddialar (tr_TR.UTF-8 locale gerekir)
 python tools/package_skill.py                 # dist/locale-trap-hunter.skill
 # isteğe bağlı, skill klasöründe: claude plugin eval . --allow-tools Write,Edit,Bash --scaffold  (ücretli model çağrıları)
